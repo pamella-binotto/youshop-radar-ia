@@ -1,6 +1,6 @@
-# ⚡ You.Shop | Control & AI — Radar Preditivo de Ruptura
+# ⚡ YouShop | Control & AI — Radar Preditivo de Ruptura
 
-Protótipo funcional desenvolvido para o **Desafio de Inovação — Programa de Estágio You.Shop 2027**.
+Protótipo funcional desenvolvido para o **Desafio de Inovação — Programa de Estágio YouShop 2027**.
 
 A aplicação resolve um gargalo crítico de operações e atendimento no social commerce: **rupturas de estoque causadas por picos repentinos de divulgação de creators**. Em vez de reagir apenas quando o produto esgota e os pedidos atrasam, o sistema cruza a velocidade de cliques nos links rastreáveis com o saldo físico em tempo real, acionando travas preventivas e comunicação proativa com o comprador.
 
@@ -8,7 +8,7 @@ A aplicação resolve um gargalo crítico de operações e atendimento no social
 
 ## 🎯 O Problema Resolvido
 
-No ecossistema da **You.Shop**, marcas cadastram produtos físicos e *creators* divulgam links rastreáveis para suas audiências. Quando um conteúdo viraliza:
+No ecossistema da **YouShop**, marcas cadastram produtos físicos e *creators* divulgam links rastreáveis para suas audiências. Quando um conteúdo viraliza:
 - O volume de acessos e vendas dispara em poucas horas.
 - O estoque físico pode acabar antes que o produtor perceba ou pause a campanha.
 - **Consequência:** Vendas sem lastro, atrasos na entrega, aumento de tickets no *Atendimento ao Comprador*, reclamações públicas, estornos e *chargebacks*.
